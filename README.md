@@ -75,7 +75,7 @@ The goal isn't just to collect solutions, but to **understand the underlying pat
 
 Synced automatically by SolveBase.
 
-**Total solved: 83**
+**Total solved: 84**
 
 ## Codeforces
 
@@ -92,7 +92,7 @@ Solutions by [Codeforces](https://codeforces.com/profile/), organized by difficu
 
 Solutions organized by primary topic folder.
 
-**Solved: 83**
+**Solved: 84**
 
 | Topic | Solved |
 | --- | --- |
@@ -111,6 +111,7 @@ Solutions organized by primary topic folder.
 | [stack](./leetcode/stack) | 5 |
 | [string](./leetcode/string) | 3 |
 | [tree](./leetcode/tree) | 7 |
+| [trie](./leetcode/trie) | 1 |
 | [two-pointers](./leetcode/two-pointers) | 11 |
 | [union-find](./leetcode/union-find) | 1 |
 
